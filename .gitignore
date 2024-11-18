@@ -1,0 +1,6 @@
+.idea/
+*TAU.nc
+__pycache__/
+plots
+*pdf
+
